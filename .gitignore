@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+*.egg-info/
+
+README.md
+
+# Data files (too large for git — download via setup script)
+data/challenge_video.mp4
+data/car_dashboard_cam*.mp4
+data/calibration.npz
+data/output_video/
+data/output_frames/
+
+# Logs
+data/lane_detection.log
+*.log
+
+# Model weights (download separately)
+models/ufld_tusimple.onnx
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/

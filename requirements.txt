@@ -1,0 +1,21 @@
+# ASE Lane Detection — Python dependencies
+# Install with: pip install -r requirements.txt
+
+# Core computer vision
+numpy>=1.24.0
+opencv-python-headless>=4.8.0   # headless = no GUI dependency (use opencv-python if you need --live)
+
+# Video processing
+moviepy>=1.0.3
+imageio>=2.31.0
+imageio-ffmpeg>=0.4.9
+
+# Utilities
+tqdm>=4.66.0
+matplotlib>=3.8.0
+scipy>=1.11.0
+
+# Deep learning inference (CPU) — for DL fallback
+# Install GPU version separately if you have CUDA:
+# pip install onnxruntime-gpu
+onnxruntime>=1.16.0
